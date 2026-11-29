@@ -1,35 +1,40 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-11-28T03:29:57Z",
+  "generated_at_utc": "2026-11-29T03:30:46Z",
   "login": "dedsec1121fk",
   "name": "FK",
   "followers": 194,
-  "repositories": 10,
-  "stars": 981,
+  "repositories": 11,
+  "stars": 982,
   "forks": 383,
-  "contributions_1y": 5928,
-  "commits_1y": 3331,
+  "contributions_1y": 6317,
+  "commits_1y": 4761,
   "issues_1y": 4,
-  "pull_requests_1y": 14,
+  "pull_requests_1y": 15,
   "reviews_1y": 0,
-  "private_contributions_1y": 2568,
-  "current_streak": 17,
-  "longest_streak_1y": 18,
+  "private_contributions_1y": 1525,
+  "current_streak": 19,
+  "longest_streak_1y": 19,
   "languages": [
     {
       "name": "Python",
-      "size": 24309004,
+      "size": 25323691,
       "color": "#3572A5"
     },
     {
       "name": "HTML",
-      "size": 8835216,
+      "size": 8838178,
       "color": "#e34c26"
     },
     {
       "name": "Befunge",
       "size": 2589254,
       "color": "#8b949e"
+    },
+    {
+      "name": "Java",
+      "size": 1027365,
+      "color": "#b07219"
     },
     {
       "name": "JavaScript",
@@ -43,7 +48,7 @@
     },
     {
       "name": "Shell",
-      "size": 219807,
+      "size": 224461,
       "color": "#89e051"
     },
     {
@@ -55,11 +60,6 @@
       "name": "C",
       "size": 37954,
       "color": "#555555"
-    },
-    {
-      "name": "Java",
-      "size": 35447,
-      "color": "#b07219"
     },
     {
       "name": "Lua",
@@ -105,11 +105,16 @@
       "name": "TypeScript",
       "size": 1182,
       "color": "#3178c6"
+    },
+    {
+      "name": "Batchfile",
+      "size": 278,
+      "color": "#C1F12E"
     }
   ],
   "rate_limit": {
     "cost": 1,
     "remaining": 4999,
-    "resetAt": "2026-11-28T04:29:58Z"
+    "resetAt": "2026-11-29T04:30:46Z"
   }
 }
