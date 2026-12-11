@@ -4,26 +4,26 @@
   <rect x="20" y="43" width="46" height="2" rx="1" fill="#ff79c6" opacity="0.88"/>
   <text x="20" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" fill="#ff79c6">Most Used Languages</text>
   <circle cx="94" cy="125" r="45" fill="none" stroke="#363b45" stroke-width="13" opacity="0.62"/>
-  <circle cx="94" cy="125" r="45" fill="none" stroke="#ff79c6" stroke-width="13" stroke-dasharray="177.96 104.78" stroke-dashoffset="-0.00" transform="rotate(-90 94 125)"/>
-  <circle cx="94" cy="125" r="45" fill="none" stroke="#8be9fd" stroke-width="13" stroke-dasharray="63.25 219.50" stroke-dashoffset="-177.96" transform="rotate(-90 94 125)"/>
-  <circle cx="94" cy="125" r="45" fill="none" stroke="#ff79c6" stroke-width="13" stroke-dasharray="18.18 264.56" stroke-dashoffset="-241.21" transform="rotate(-90 94 125)"/>
-  <circle cx="94" cy="125" r="45" fill="none" stroke="#bd93f9" stroke-width="13" stroke-dasharray="9.12 273.63" stroke-dashoffset="-259.39" transform="rotate(-90 94 125)"/>
-  <circle cx="94" cy="125" r="45" fill="none" stroke="#fca7d6" stroke-width="13" stroke-dasharray="6.07 276.68" stroke-dashoffset="-268.51" transform="rotate(-90 94 125)"/>
-  <circle cx="94" cy="125" r="45" fill="none" stroke="#74b5c9" stroke-width="13" stroke-dasharray="5.13 277.61" stroke-dashoffset="-274.57" transform="rotate(-90 94 125)"/>
+  <circle cx="94" cy="125" r="45" fill="none" stroke="#ff79c6" stroke-width="13" stroke-dasharray="177.32 105.43" stroke-dashoffset="-0.00" transform="rotate(-90 94 125)"/>
+  <circle cx="94" cy="125" r="45" fill="none" stroke="#8be9fd" stroke-width="13" stroke-dasharray="62.99 219.75" stroke-dashoffset="-177.32" transform="rotate(-90 94 125)"/>
+  <circle cx="94" cy="125" r="45" fill="none" stroke="#ff79c6" stroke-width="13" stroke-dasharray="18.10 264.64" stroke-dashoffset="-240.31" transform="rotate(-90 94 125)"/>
+  <circle cx="94" cy="125" r="45" fill="none" stroke="#bd93f9" stroke-width="13" stroke-dasharray="10.15 272.59" stroke-dashoffset="-258.41" transform="rotate(-90 94 125)"/>
+  <circle cx="94" cy="125" r="45" fill="none" stroke="#fca7d6" stroke-width="13" stroke-dasharray="6.04 276.70" stroke-dashoffset="-268.57" transform="rotate(-90 94 125)"/>
+  <circle cx="94" cy="125" r="45" fill="none" stroke="#74b5c9" stroke-width="13" stroke-dasharray="5.11 277.63" stroke-dashoffset="-274.61" transform="rotate(-90 94 125)"/>
   <text x="94" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#ff79c6" text-anchor="middle">63%</text>
   <text x="94" y="141" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="8" font-weight="550" fill="#f8f8f2" text-anchor="middle" opacity="0.56">Python</text>
   <circle cx="184" cy="68" r="4" fill="#ff79c6"/>
   <text x="196" y="72" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" opacity="0.76">Python</text>
-  <text x="416" y="72" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" text-anchor="end" opacity="0.76">62.9%</text>
+  <text x="416" y="72" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" text-anchor="end" opacity="0.76">62.7%</text>
   <circle cx="184" cy="89" r="4" fill="#8be9fd"/>
   <text x="196" y="93" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" opacity="0.76">HTML</text>
-  <text x="416" y="93" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" text-anchor="end" opacity="0.76">22.4%</text>
+  <text x="416" y="93" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" text-anchor="end" opacity="0.76">22.3%</text>
   <circle cx="184" cy="110" r="4" fill="#ff79c6"/>
   <text x="196" y="114" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" opacity="0.76">Befunge</text>
   <text x="416" y="114" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" text-anchor="end" opacity="0.76">6.4%</text>
   <circle cx="184" cy="131" r="4" fill="#bd93f9"/>
   <text x="196" y="135" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" opacity="0.76">Java</text>
-  <text x="416" y="135" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" text-anchor="end" opacity="0.76">3.2%</text>
+  <text x="416" y="135" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" text-anchor="end" opacity="0.76">3.6%</text>
   <circle cx="184" cy="152" r="4" fill="#fca7d6"/>
   <text x="196" y="156" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" opacity="0.76">JavaScript</text>
   <text x="416" y="156" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11" font-weight="450" fill="#f8f8f2" text-anchor="end" opacity="0.76">2.1%</text>
