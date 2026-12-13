@@ -4,8 +4,8 @@
   <rect x="20" y="43" width="46" height="2" rx="1" fill="#88c0d0" opacity="0.88"/>
   <text x="20" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" fill="#88c0d0">Most Used Languages</text>
   <circle cx="94" cy="125" r="45" fill="none" stroke="#333943" stroke-width="13" opacity="0.62"/>
-  <circle cx="94" cy="125" r="45" fill="none" stroke="#88c0d0" stroke-width="13" stroke-dasharray="177.24 105.51" stroke-dashoffset="-0.00" transform="rotate(-90 94 125)"/>
-  <circle cx="94" cy="125" r="45" fill="none" stroke="#88c0d0" stroke-width="13" stroke-dasharray="62.87 219.87" stroke-dashoffset="-177.24" transform="rotate(-90 94 125)"/>
+  <circle cx="94" cy="125" r="45" fill="none" stroke="#88c0d0" stroke-width="13" stroke-dasharray="177.23 105.51" stroke-dashoffset="-0.00" transform="rotate(-90 94 125)"/>
+  <circle cx="94" cy="125" r="45" fill="none" stroke="#88c0d0" stroke-width="13" stroke-dasharray="62.87 219.87" stroke-dashoffset="-177.23" transform="rotate(-90 94 125)"/>
   <circle cx="94" cy="125" r="45" fill="none" stroke="#8fbcbb" stroke-width="13" stroke-dasharray="18.07 264.67" stroke-dashoffset="-240.11" transform="rotate(-90 94 125)"/>
   <circle cx="94" cy="125" r="45" fill="none" stroke="#d8dee9" stroke-width="13" stroke-dasharray="10.41 272.33" stroke-dashoffset="-258.18" transform="rotate(-90 94 125)"/>
   <circle cx="94" cy="125" r="45" fill="none" stroke="#acd1dd" stroke-width="13" stroke-dasharray="6.03 276.71" stroke-dashoffset="-268.59" transform="rotate(-90 94 125)"/>
